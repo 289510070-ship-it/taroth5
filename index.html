@@ -250,7 +250,7 @@ footer{text-align:center;color:var(--dim);font-size:12px;padding:26px 16px;borde
 <div class="ad-slot" id="adTop">
   <span class="ad-ph">广告位 AD-1 · 顶部信息流（待接入：把广告联盟代码粘到这里）</span>
 </div>
-<p class="disclaimer">上方为第三方广告，内容由广告主提供，与本工具无关；点击前请自行甄别。</p>
+<p class="disclaimer" id="adNote">上方为第三方广告，内容由广告主提供，与本工具无关；点击前请自行甄别。</p>
 
 <section id="overview">
 <h2 class="sec">〇、体系总览</h2>
@@ -1478,7 +1478,7 @@ var SHOP_ITEMS=[
 // ====== 显示开关：后期要上线广告 / 好物分享，把对应值改为 true 即可 ======
 var SHOW_ADS = false;   // 顶部 #adTop 与底部 #adBottom 广告位
 var SHOW_SHOP = false;  // #shop「好物分享」商品区
-if(!SHOW_ADS){ ['adTop','adBottom'].forEach(function(id){ var el=document.getElementById(id); if(el) el.style.display='none'; }); }
+if(!SHOW_ADS){ ['adTop','adBottom','adNote'].forEach(function(id){ var el=document.getElementById(id); if(el) el.style.display='none'; }); }
 if(!SHOW_SHOP){ var _shopSec=document.getElementById('shop'); if(_shopSec) _shopSec.style.display='none'; }
 
 // 广告位：粘贴即生效（检测到真实广告代码后自动隐藏占位提示）
